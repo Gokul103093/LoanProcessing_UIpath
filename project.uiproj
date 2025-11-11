@@ -1,0 +1,6 @@
+{
+  "Name": "Loan Processing Process",
+  "ProjectType": "Process",
+  "Description": "Loan Processing Process using RE Framework",
+  "MainFile": "Main.xaml"
+}

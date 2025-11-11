@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Email Address of Reques…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "YdzgQfI-JESOWjJf4tvd2w",
+  "Reference": "AAeX2KRVUkes9pbYQoGPFg/YdzgQfI-JESOWjJf4tvd2w",
+  "ParentRef": "AAeX2KRVUkes9pbYQoGPFg/nNfolf3Z5UKOCamlHxcM5g",
+  "Created": "2025-11-05T14:59:54.3556974Z",
+  "Updated": "2025-11-05T17:36:05.2462247Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

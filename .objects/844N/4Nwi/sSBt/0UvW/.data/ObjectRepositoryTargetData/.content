@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UYRQ2YrlX0Gk6POqRyigVQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/690b8bbfffae72ab61e2fb2b/8/true" CVScreenId="da3d2a1f-c95c-48c2-ab4a-d910dacfeb17" CvType="AnyWordGroup" DesignTimeRectangle="377, 577, 1165, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='loanID' tag='H4' /&gt;" Guid="b912f7b9-296a-4545-8e68-6bc0a7b95bf7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="da3d2a1f-c95c-48c2-ab4a-d910dacfeb17" CvTextArea="836, 537, 243, 24" CvTextArgument="Your new loan ID is:" CvType="Text" DesignTimeRectangle="377, 536, 1165, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl idx='2' aaname=' Your new loan ID is: ' tag='H5' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='H5' class='text-white' aaname=' Your new loan ID is: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Your new loan ID is:' /&gt;" Guid="374f32bc-31cd-4705-8f76-11d9c164195b" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="44fc6505c80fcc07302f652092ca8361.png" xmlns="">0G36AKR4H7U-1HTQA6NxNSQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
